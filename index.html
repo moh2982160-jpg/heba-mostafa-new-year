@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080b18" />
+    <title>بداية ذكرياتنا | مصطفى وهبه</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true"></div>
+
+    <main>
+      <section class="scene active" id="welcome">
+        <div class="eyebrow">حكاية حب وذكريات</div>
+        <h1 class="gold">2027</h1>
+        <p class="subtitle">سنة جديدة... وذكريات عمرها سنين</p>
+        <p class="intro">في حكايات بتبدأ صدفة، وتفضل أجمل حكاية في العمر.</p>
+        <button class="main-btn" data-next="tree" type="button">افتحوا المفاجأة ✨</button>
+      </section>
+
+      <section class="scene" id="tree">
+        <div class="snow" aria-hidden="true"></div>
+        <div class="tree" aria-hidden="true">🎄</div>
+        <h2 class="gold">كل سنة وإنتوا مع بعض</h2>
+        <p>سنة جديدة مليانة حب وراحة وذكريات حلوة.</p>
+        <button class="main-btn" data-next="story" type="button">نرجع لأول الحكاية ❤️</button>
+      </section>
+
+      <section class="scene" id="story">
+        <div class="eyebrow">من سنة 2007</div>
+        <h2 class="gold">بداية ذكرياتنا</h2>
+        <p class="story-text">
+          في سنة 2007 بدأت حكاية جميلة...
+          حكاية كبرت يوم بعد يوم، وبقت عيلة وبيت وذكريات
+          كتير تستاهل تتحكي.
+        </p>
+        <div class="year">2007 <span>♥</span> 2027</div>
+        <button class="main-btn" data-next="letter" type="button">رسالة من مصطفى لهبه 💌</button>
+      </section>
+
+      <section class="scene" id="letter">
+        <div class="letter-card">
+          <div class="envelope" aria-hidden="true">💌</div>
+          <h2 class="gold">إلى هبه جمال</h2>
+          <p>
+            هبه، كل سنة وإنتِ أجمل نعمة في حياتي.
+            من أول حكايتنا سنة 2007 لحد النهارده،
+            كل سنة بتعدّي بتأكدلي إن أجمل حاجة
+            في العمر هي وجودك جنبي.
+            ربنا يديم بينا المودة والرحمة،
+            ويجعل كل اللي جاي أجمل لينا ولعيلتنا.
+          </p>
+          <div class="signature">زوجك مصطفى ❤️</div>
+        </div>
+        <button class="main-btn" data-next="gallery" type="button">شوفوا ذكرياتنا 📸</button>
+      </section>
+
+      <section class="scene wide" id="gallery">
+        <div class="eyebrow">أجمل لحظات العمر</div>
+        <h2 class="gold">صور من حكايتنا</h2>
+        <p>كل صورة وراها حكاية... وكل ذكرى ليها مكان في القلب.</p>
+
+        <div class="gallery">
+          <figure>
+            <img src="media/photos/mustafa.jpg" alt="مصطفى في طفولته" />
+            <figcaption>مصطفى زمان</figcaption>
+          </figure>
+          <figure>
+            <img src="media/photos/heba.jpg" alt="هبه في طفولتها" />
+            <figcaption>هبه زمان</figcaption>
+          </figure>
+          <figure>
+            <img src="media/photos/family.jpg" alt="صورة العائلة" />
+            <figcaption>أجمل عيلة</figcaption>
+          </figure>
+          <figure>
+            <img src="media/photos/childhood.jpg" alt="صورة من الطفولة" />
+            <figcaption>ذكريات صغيرة وحب كبير</figcaption>
+          </figure>
+        </div>
+
+        <button class="main-btn" data-next="videos" type="button">شوفوا الفيديوهات 🎬</button>
+      </section>
+
+      <section class="scene wide" id="videos">
+        <div class="eyebrow">لحظات تستاهل تتعاد</div>
+        <h2 class="gold">فيديوهات الذكريات</h2>
+        <div class="videos">
+          <video controls preload="metadata" playsinline>
+            <source src="media/videos/memory1.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+          <video controls preload="metadata" playsinline>
+            <source src="media/videos/memory2.mp4" type="video/mp4" />
+            متصفحك لا يدعم تشغيل الفيديو.
+          </video>
+        </div>
+        <button class="main-btn" data-next="final" type="button">آخر مفاجأة ❤️</button>
+      </section>
+
+      <section class="scene" id="final">
+        <div class="big-heart" aria-hidden="true">❤️</div>
+        <h2 class="gold">لسه أجمل الذكريات جاية</h2>
+        <p class="final-message">
+          كل سنة ومصطفى وهبه مع بعض،
+          وكل سنة والعيلة بخير وسعادة،
+          وربنا يجعل 2027 سنة مليانة خير وحب.
+        </p>
+        <div class="signature">بحبكم — ابنكم ❤️</div>
+        <button class="main-btn" id="restartButton" type="button">نعيش الحكاية من الأول ↺</button>
+      </section>
+    </main>
+
+    <footer>صُنع بكل الحب لعيلة مصطفى وهبه © 2027</footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
